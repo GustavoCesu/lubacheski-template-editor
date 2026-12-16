@@ -1,0 +1,4 @@
+pillow>=10
+numpy>=1.26
+opencv-python>=4.8
+ttkbootstrap>=1.10

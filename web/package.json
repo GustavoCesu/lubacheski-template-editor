@@ -1,0 +1,31 @@
+{
+  "name": "template-pipeline-web",
+  "private": true,
+  "version": "1.0.0",
+  "description": "Template composition editor — TypeScript + React + Konva. Python is used only for background removal (server/).",
+  "type": "module",
+  "scripts": {
+    "dev": "vite",
+    "build": "tsc --noEmit && vite build",
+    "preview": "vite preview",
+    "server": "uvicorn main:app --reload --port 8001",
+    "server-dir-note": "run from ../server: uvicorn main:app --reload --port 8001",
+    "test:e2e": "playwright test"
+  },
+  "dependencies": {
+    "konva": "^10.0.2",
+    "react": "^18.3.1",
+    "react-dom": "^18.3.1",
+    "react-konva": "^18.2.10",
+    "use-image": "^1.1.1"
+  },
+  "devDependencies": {
+    "@playwright/test": "^1.63.0",
+    "@types/node": "^26.6.4",
+    "@types/react": "^18.3.3",
+    "@types/react-dom": "^18.3.0",
+    "@vitejs/plugin-react": "^4.3.1",
+    "typescript": "^5.5.3",
+    "vite": "^5.4.8"
+  }
+}
